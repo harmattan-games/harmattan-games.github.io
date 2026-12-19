@@ -6,3 +6,11 @@
     "embed": "https://itch.io/embed/4660691"
   }
 ]
+
+{
+  "id": "pass-or-crush",
+  "title": "Pass or Crush",
+  "description": "Runner arcade 2D rapide avec cartes Urbaine et Plage.",
+  "platform": "Windows (itch.io)",
+  "itch_url": "https://touchgame-master.itch.io/pass-or-crush"
+}
