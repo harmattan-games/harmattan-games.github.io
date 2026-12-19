@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "title": "Safari Dash",
     "url": "https://touchgame-master.itch.io/safari-dash",
@@ -14,7 +14,8 @@
   {
     "title": "Pass or Crush (version web)",
     "play": "play/pass-or-crush/",
-    "image": "play/pass-or-crush/index.png",
+    "image": "https://img.itch.zone/aW1nLzM0MjI2ODQxLnBuZw==/508x254%23b/wJ4yxq.png",
     "description": "Joue directement dans ton navigateur, sans téléchargement."
   }
 ]
+
