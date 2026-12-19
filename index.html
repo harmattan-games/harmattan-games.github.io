@@ -114,11 +114,12 @@ fetch('games.json').then(r => r.json()).then(games => {
       media.append(el('div','ph', g.title.charAt(0)));
     }
     const info = el('div','info');
-    const name = platformOf(g.url, g.platform);
+    const name = g.play ? 'Navigateur' : platformOf(g.url, g.platform);
     info.append(el('span','badge',name), el('h3','',g.title));
     if(g.description) info.append(el('p','',g.description));
-    const a = el('a','btn','Voir sur ' + name);
-    a.href = g.url; a.target = '_blank'; a.rel = 'noopener';
+    const a = el('a','btn', g.play ? '▶ Jouer maintenant' : 'Voir sur ' + name);
+    a.href = g.play || g.url;
+    if(!g.play){ a.target = '_blank'; a.rel = 'noopener'; }
     info.append(a);
     card.append(media, info);
     box.append(card);
