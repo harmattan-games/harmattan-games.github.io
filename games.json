@@ -11,4 +11,10 @@
     "description": "Un runner arcade 2D rapide avec les cartes Urbaine et Plage. Esquive les obstacles et bats ton record. Disponible sur Windows.",
     "embed": "https://itch.io/embed/5663409"
   }
-]
+],
+{
+  "title": "Pass or Crush (version web)",
+  "play": "play/pass-or-crush/",
+  "image": "play/pass-or-crush/index.png",
+  "description": "Joue directement dans ton navigateur, sans téléchargement."
+}
